@@ -41,7 +41,7 @@ No accounts mandatory. No tracking. No advertisements. Just instant, bit-perfect
 | :--- | :--- | :--- | :--- |
 | **Echo Desktop Installer (Recommended)** | Windows 10 / 11 (64-bit) | Standard Windows setup installer with Start Menu & Desktop shortcuts | **[Download Echo-Setup-v1.0.4.exe](https://github.com/wadecalvin9/echo-releases/releases/download/v1.0.4/Echo-Setup-v1.0.4.exe)** • [View in Repo](Echo-Setup-v1.0.4.exe) |
 | **Echo Desktop Portable Zip** | Windows 10 / 11 (64-bit) | Portable zip (standalone, all DLLs included) | **[Download Echo-Desktop-Windows-x64.zip](https://github.com/wadecalvin9/echo-releases/releases/download/v1.0.4/Echo-Desktop-Windows-x64.zip)** • [View in Repo](Echo-Desktop-Windows-x64.zip) |
-| **Echo Android (Universal APK)** | Android 7.0+ (API 24+) | Supports `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` | **[Download Echo-1.0.3-core-release-4.apk](https://github.com/wadecalvin9/echo-releases/releases/download/v1.0.5/Echo-1.0.4-core-release-5.apk)** |
+| **Echo Android (Universal APK)** | Android 7.0+ (API 24+) | Supports `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` | **[Download Echo-1.0.4-core-release-5.apk](https://github.com/wadecalvin9/echo-releases/releases/download/v1.0.5/Echo-1.0.4-core-release-5.apk)** |
 
 ---
 
